@@ -7,12 +7,18 @@ struct Point {
 #[derive(Debug)]
 enum Message {
     // TODO: Define the different variants used below.
+    Move(Point),
+    Resize{width: u32, height: u32},
+    Echo(String),
+    ChangeColor(u32, u32, u32),
+    Quit,
 }
 
 impl Message {
     fn call(&self) {
         println!("{self:?}");
     }
+
 }
 
 fn main() {
