@@ -1,10 +1,6 @@
 fn trim_me(input: &str) -> &str {
     // TODO: Remove whitespace from both ends of a string.
-    for char in input.chars() {
-        if char == String::from(' ') {
-            
-        }
-    }
+    input.trim()
 }
 
 fn compose_me(input: &str) -> String {
@@ -14,6 +10,7 @@ fn compose_me(input: &str) -> String {
 
 fn replace_me(input: &str) -> String {
     // TODO: Replace "cars" in the string with "balloons".
+    input.replace("cars", "balloons")
 }
 
 fn main() {
